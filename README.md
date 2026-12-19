@@ -43,7 +43,13 @@ npx skills add void-sleep/agent-skills --skill tech-docs-blog-writing -g -y
 
 支持 Claude Code、Codex、Cursor 等主流 AI 编码助手。装好后，在对话里直接描述要写或要改的文稿。
 
-## 仓库结构
+## 贡献指南
+
+欢迎指出规则漏洞、补可复现的写作门禁，或提交新的写作 skill。功能重复时扩展已有 skill，不新建。
+
+[CONTRIBUTING.md](CONTRIBUTING.md) · [Issue](https://github.com/void-sleep/agent-skills/issues) · [Pull Request](https://github.com/void-sleep/agent-skills/pulls)
+
+### 仓库结构
 
 ```text
 agent-skills/
@@ -57,19 +63,13 @@ agent-skills/
 
 新增 skill 放在 `skills/<name>/SKILL.md`，目录名与 frontmatter 的 `name` 一致。规范见 [docs/guidelines/skill-spec.md](docs/guidelines/skill-spec.md)。
 
-## 开发
+### 开发
 
 ```bash
 # 要求：Node >= 26，pnpm 12
 pnpm install
 pnpm lint:md
 ```
-
-## 贡献
-
-欢迎指出规则漏洞、补可复现的写作门禁，或提交新的写作 skill。功能重复时扩展已有 skill，不新建。
-
-[CONTRIBUTING.md](CONTRIBUTING.md) · [Issue](https://github.com/void-sleep/agent-skills/issues) · [Pull Request](https://github.com/void-sleep/agent-skills/pulls)
 
 ## 相关资源
 
