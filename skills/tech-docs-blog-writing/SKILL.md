@@ -5,7 +5,7 @@ metadata:
   tags:
     - writing
   author: void-sleep
-  version: "1.6.4"
+  version: "1.6.5"
 ---
 
 # Tech Docs Blog Writing
@@ -73,6 +73,8 @@ metadata:
 其余按需：问题 → 怎么工作 → 取舍 → 怎么用/复现 → 失败与极限。
 
 ## 正文
+
+每句只陈述对象本身的一件事实。需要另一个对象时，只放链接。
 
 术语首次出现写规范名和通行缩写。层级不跳级。内链写目标页主题。图写 `alt`。
 
